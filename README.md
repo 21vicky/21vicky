@@ -229,3 +229,4 @@ Educational fake news classification application.
 <sub>Made with 💗 and lots of ☕ by Vignesh U</sub>
 
 </div><img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:EF93C4,50:FF69B4,100:F8BBD0&height=120&section=footer" alt="Footer"/>
+.
