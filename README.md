@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HD PIKACHU HEADER -->
-<img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png" width="220" alt="Pikachu"/>
+<img src="./pikachu-hi.svg" width="100%" alt="Pikachu saying Hi"/>
 
 <h1>VIGNESH U</h1>
 <h3>⚡ Full Stack Developer | Data Analyst | AI Explorer ⚡</h3>
